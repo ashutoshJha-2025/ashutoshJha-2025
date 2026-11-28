@@ -86,7 +86,7 @@
   <img width="12" />
   <a href="https://x.com/AshutoshJha054"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" alt="Twitter / X" /></a>
   <img width="12" />
-  <a href="https://www.youtube.com/@YOUR-HANDLE"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" alt="YouTube" /></a>
+  <a href="https://youtube.com/@ashutosh_jha_8?si=AzxJOG_gPZjUhShc"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" alt="YouTube" /></a>
   <img width="12" />
   <a href="https://leetcode.com/u/ashutoshJha-0811"><img src="https://cdn.simpleicons.org/leetcode/FFA116" width="52" alt="LeetCode" /></a>
   <img width="12" />
