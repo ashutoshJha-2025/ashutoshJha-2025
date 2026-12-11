@@ -93,6 +93,10 @@
   <a href="https://www.geeksforgeeks.org/profile/ashutoshjha054"><img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" width="52" alt="GeeksforGeeks" /></a>
 </p>
 
+
 ###
 
-<p align="left"><i>⭐ If you like something here, drop a star. Let's build something great together!</i></p>
+<h2 align="left">⏪ 2026 Rewind</h2>
+
+[![Ashutosh Jha's GitHub Rewind 2026](https://gitshine.com/card/ashutoshJha-2025?layout=wrapped)](https://gitshine.com/stats/ashutoshJha-2025)
+[![ashutoshJha-2025's GitHub stats](https://gitshine.com/card/ashutoshJha-2025?layout=years)](https://gitshine.com/stats/ashutoshJha-2025)
