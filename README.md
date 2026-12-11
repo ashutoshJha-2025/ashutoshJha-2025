@@ -100,3 +100,4 @@
 
 [![Ashutosh Jha's GitHub Rewind 2026](https://gitshine.com/card/ashutoshJha-2025?layout=wrapped)](https://gitshine.com/stats/ashutoshJha-2025)
 [![ashutoshJha-2025's GitHub stats](https://gitshine.com/card/ashutoshJha-2025?layout=years)](https://gitshine.com/stats/ashutoshJha-2025)
+<p align="left"><img src="./public/LeetCode-2026.png" width="49%" alt="LeetCode 2026 Rewind" /><img src="./public/TUf-2026.png" width="49%" alt="TUf 2026 Rewind" /></p>
